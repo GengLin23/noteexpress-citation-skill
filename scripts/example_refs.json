@@ -1,0 +1,50 @@
+{
+  "references": {
+    "{00000000-0000-4000-8000-000000000001}": {
+      "id": 1,
+      "uid": "{00000000-0000-4000-8000-000000000001}",
+      "dbuid": "{00000000-0000-4000-8100-000000000100}",
+      "title": "合成题录一：数据接收系统示例",
+      "template": "Conference Paper",
+      "author": "林甲; 高乙",
+      "year": 2021,
+      "details": {
+        "_language": "Chinese",
+        "_publisher": "示例出版社",
+        "_section": "示例章节",
+        "_url": "https://example.invalid/refs/01"
+      }
+    },
+    "{00000000-0000-4000-8000-000000000002}": {
+      "id": 2,
+      "uid": "{00000000-0000-4000-8000-000000000002}",
+      "dbuid": "{00000000-0000-4000-8100-000000000100}",
+      "title": "Synthetic Record Two: A Small Sequence Model",
+      "template": "Conference Paper",
+      "author": "Example, A; Demo, B; Sample, C",
+      "year": 2022,
+      "details": {
+        "_language": "English",
+        "_conference": "Example Methods Workshop",
+        "_pages": "55-64",
+        "_url": "https://example.invalid/refs/02"
+      }
+    },
+    "{00000000-0000-4000-8000-000000000003}": {
+      "id": 3,
+      "uid": "{00000000-0000-4000-8000-000000000003}",
+      "dbuid": "{00000000-0000-4000-8100-000000000100}",
+      "title": "Synthetic Record Three: A Benchmark Design",
+      "template": "Journal Article",
+      "author": "Demo, D; Fixture, F",
+      "year": 2023,
+      "details": {
+        "_language": "English",
+        "_journal": "Example Test Journal",
+        "_volume": "1",
+        "_pages": "101-116",
+        "_doi": "10.0000/example.fixture.03"
+      }
+    }
+  }
+}
